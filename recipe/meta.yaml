@@ -3,7 +3,7 @@
 
 package:
   name: r-reactr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9b690d7d4de54cbecca16deea9684f1d4aba91b2b280b38ea13c63eb5e57d892
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
